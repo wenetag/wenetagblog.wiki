@@ -1,3 +1,4 @@
+![Wohnung vs. Haus: Welche Wohnform passt am besten zu Ihnen?](https://i.imgur.com/FepkEm8.png)
 Ist es besser, ein eigenes Haus zu bauen oder eine Wohnung zu kaufen? Diese Frage wird unter den Menschen immer wieder diskutiert. Vor allem, wenn Sie zum ersten Mal ein Haus kaufen, sind Sie vielleicht verwirrt, wie Sie sich in Ihrer ersten Wohnung einrichten sollen. In dieser Situation haben Sie viel zu tun, z. B. mit der Aufnahme eines Kredits oder der Auswahl des Wohnorts. Und noch davor müssen Sie sich zwischen einer Wohnung und einem Haus zum Kauf entscheiden. In diesem Artikel geben wir Ihnen Informationen, die Ihnen helfen, die beste Wahl zu treffen.
 
 ## Was ist eine Wohnung?
